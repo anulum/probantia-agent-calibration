@@ -1,0 +1,112 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+Commercial license available
+© Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+© Code 2020–2026 Miroslav Šotek. All rights reserved.
+ORCID: 0009-0009-3560-0851
+Contact: www.anulum.li | protoscience@anulum.li
+PROBANTIA-AGENT-CALIBRATION — repository foundation
+-->
+
+# Probantia Agent Calibration
+
+Probantia Agent Calibration is being built to measure the agent fleet itself as a scientific instrument: do the agents' stated probabilities and predictions match the outcomes that admission later accepts, and how independent are reviewers from different vendors in practice? It covers:
+
+- binding every forecast probability, abstention, denominator and outcome window to its attempt;
+- rights-cleared cohort manifests;
+- calibration reports by observability and shared calibration cohort;
+- the scientific-method playbooks the agents follow;
+- measured reviewer independence.
+
+Probantia Agent Calibration is part of the **Scientific Discovery and Experimentation** group (SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION). The group's seven repositories and their dependencies are described in the group map, `docs/ecosystem.md` in Probantia, which is written once the foundations are complete.
+
+**What this checkout holds:** repository validation tooling and documentation only. Full foundation qualification is in progress.
+
+There is no calibrate, measure or rank command, no registered record format, and no calibration round, cohort or playbook.
+
+**What does not exist yet:**
+- a forecast binding or cohort manifest;
+- a calibration report or independence measurement;
+- a playbook;
+- a registered record schema;
+- any calibration round.
+
+## Boundary
+
+**What this project owns:**
+
+| Record | Scope |
+|---|---|
+| Forecast binding | A forecast's probabilities, predeclared abstention, denominator and outcome window, bound to its attempt |
+| Cohort manifest | A rights-cleared set of attempts and their permitted outcome projections |
+| Calibration report | Calibration by observability and shared calibration cohort, with related runs counted as related |
+| Playbook | A versioned scientific-method procedure for one step of the cycle |
+| Independence measurement | How often reviewers from different vendors agree and disagree, measured on admitted outcomes |
+
+**Static imports:** only Probantia Admission and Congruentia Benchmark. A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
+
+**Records read without importing their code:**
+
+| Source | Records consumed |
+|---|---|
+| Probantia Registry | admitted outcomes by digest |
+| Fleet telemetry | read-only operational data, owned outside this group |
+
+**Downstream:** fleet assurance reads its results by digest.
+
+**Explicit non-claims and operating boundaries:**
+- Agents are never ranked on hidden or missing labels.
+- Runs from one calibration cohort are related and are counted as such.
+- Withheld targets and fitting data stay under separate custody.
+
+## Current tooling
+
+Repository controls inspect:
+- metadata and source attribution;
+- workflows and dependency alignment;
+- native documentation and repository inventory;
+- preflight orchestration.
+
+Metadata declares architecture-only maturity with empty implemented domain capability and claim inventories.
+
+- Use the exact environment in [Contributing](CONTRIBUTING.md).
+- Full CI and preflight belong in CI or in an explicitly admitted pre-push environment.
+- See [Validation](VALIDATION.md) for the maintained validation scope.
+
+## Intended evidence
+
+Every calibration round will be frozen before outcomes are opened, and every report will state its cohort, denominators and the outcomes it could not observe.
+
+None of the planned record schemas is registered or qualified by this foundation.
+
+## Documentation and support
+
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
+
+**Not claimed:**
+- a hosted service, released package or DOI;
+- a public CI status;
+- a calibration result, an agent ranking or an independence figure.
+
+## Licence
+
+Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is available through the contact in [NOTICE](NOTICE.md).
+
+![ANULUM](docs/assets/anulum_logo_company.jpg)
+
+![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+
+## Text and data mining reservation
+The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
+works in this repository for text and data mining, including the collection of
+this content for, and its use in, training, fine-tuning or evaluating machine
+learning and artificial intelligence models, in accordance with Article 4(3) of
+Directive (EU) 2019/790 and the national provisions transposing it.
+
+No permission for such use has been granted beyond what the licence in
+`LICENSE` grants. This reservation does not change that licence: uses the
+licence permits remain permitted on its terms, including its attribution and
+share-alike conditions.
+
+Reservation made on 2026-12-03. Requests for permission: contact the
+rightsholder through the contact listed in this repository.

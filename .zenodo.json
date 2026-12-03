@@ -1,0 +1,19 @@
+{
+  "creators": [
+    {
+      "affiliation": "ANULUM",
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "description": "Architecture-only repository validation tooling and design for measuring an agent fleet as a scientific instrument: forecast bindings, cohort manifests, calibration reports, playbooks and measured reviewer independence. No measurement or record schema is released.",
+  "keywords": [
+    "forecast calibration",
+    "agent evaluation",
+    "reviewer independence",
+    "evidence provenance"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "title": "Probantia Agent Calibration",
+  "upload_type": "software"
+}
