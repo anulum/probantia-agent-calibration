@@ -3,7 +3,7 @@
   "claims": [],
   "domain_runtime_dependencies": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "owner_group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
   "planned_owned_schema_ids": [
     "probantia_agent_calibration.forecast_binding.v1",
@@ -12,6 +12,7 @@
     "probantia_agent_calibration.playbook.v1",
     "probantia_agent_calibration.independence_measurement.v1"
   ],
+  "public_remote": "https://github.com/anulum/probantia-agent-calibration",
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-AGENT-CALIBRATION",
   "tooling_python": {

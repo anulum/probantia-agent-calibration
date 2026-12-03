@@ -2,11 +2,11 @@
   "capabilities": [],
   "claims": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-AGENT-CALIBRATION",
   "source_metadata": {
     "path": "repository-domain.json",
-    "sha256": "735917cd57247029f02ae5b6ad0a801ffbfe384d43b33470a2bf83f5b5525155"
+    "sha256": "36cbbb475e06c8ec3bcd86a6acfeb3045735077badca25bbf5152fd9385c82ee"
   }
 }

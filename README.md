@@ -10,6 +10,11 @@ PROBANTIA-AGENT-CALIBRATION — repository foundation
 
 # Probantia Agent Calibration
 
+[![Repository correctness](https://github.com/anulum/probantia-agent-calibration/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/probantia-agent-calibration/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+
 Probantia Agent Calibration is being built to measure the agent fleet itself as a scientific instrument: do the agents' stated probabilities and predictions match the outcomes that admission later accepts, and how independent are reviewers from different vendors in practice? It covers:
 
 - binding every forecast probability, abstention, denominator and outcome window to its attempt;
@@ -18,7 +23,7 @@ Probantia Agent Calibration is being built to measure the agent fleet itself as 
 - the scientific-method playbooks the agents follow;
 - measured reviewer independence.
 
-Probantia Agent Calibration is part of the **Scientific Discovery and Experimentation** group (SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION). The group's seven repositories and their dependencies are described in the group map, `docs/ecosystem.md` in Probantia, which is written once the foundations are complete.
+Probantia Agent Calibration is part of the **Scientific Discovery and Experimentation** group (SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION). The [group and project map](https://github.com/anulum/probantia/blob/main/docs/ecosystem.md) shows the group's seven repositories, their dependencies and where this repository sits.
 
 **What this checkout holds:** repository validation tooling and documentation only. Full foundation qualification is in progress.
 
