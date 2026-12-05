@@ -3740,7 +3740,7 @@
       ".github/workflows/docs.yml": "60fa9d86895de0b63bc9b5505d26d253175dc3a4f93dccc99394fa1b3da92e02",
       ".github/workflows/pre-commit.yml": "554023ad8552ff15916d9fcb167e50bfa613aa9e27697146491a7ec421e3e4dc",
       ".github/workflows/sbom.yml": "241d1379acc46a21d4918be5e398e0c33e562198af789997f59d99aefbf28ef1",
-      ".github/workflows/scorecard.yml": "e893fa4f6f31877c7bcb20e9c593fe235586a0d844f2caef7474fab454559aec",
+      ".github/workflows/scorecard.yml": "ce9e0db46d4db6ec216e21d49e3ae52e3337dd4ac14035160737e52359627ed9",
       ".github/workflows/security-audit.yml": "9a24c76bb61c91747840b94dd33e3976c92aa528b475a1e792f96cd1f41ce485",
       ".pre-commit-config.yaml": "d9e0418f9345557b3de8c8abd738e9c8a8b49d2eda1e3187ab6971b0350763fa",
       "Makefile": "fc03bcf67a3556df7f699511bec9828c1ea0dfd3a3038b0578027eef06189260",
@@ -3750,7 +3750,7 @@
       "requirements-dev.txt": "1e5c476cb3d9610a0e0f10590cad2ca74d9fd59d14596ade858a99a9bd7df652",
       "requirements-rejection.in": "fcbc3982072482bfaa8e8f2a137f17d33c492c2d2e0805e467bb762c2a572f89",
       "requirements-rejection.txt": "1678d066a9c53fd3ba185c4eee5430a2eb8af217cad60c66add451acabcd638e",
-      "workflow-provenance.json": "5e6b79e025bac17b4a5eaed4f9356306b9c5a70036ac5c4c297568e6918eb182"
+      "workflow-provenance.json": "93b9fa397e1077dd530237c12076819b2334219c56bdd1e94743b4c5ade6beab"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
