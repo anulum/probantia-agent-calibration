@@ -20,6 +20,7 @@ PROBANTIA-AGENT-CALIBRATION — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/probantia-agent-calibration)](https://api.reuse.software/info/github.com/anulum/probantia-agent-calibration)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17493/badge)](https://www.bestpractices.dev/projects/17493)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/probantia-agent-calibration/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/probantia-agent-calibration)
 
 Probantia Agent Calibration is being built to measure the agent fleet itself as a scientific instrument: do the agents' stated probabilities and predictions match the outcomes that admission later accepts, and how independent are reviewers from different vendors in practice? It covers:
 
