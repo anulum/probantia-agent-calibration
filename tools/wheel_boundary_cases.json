@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "argv": [
+        "probantia-agent-calibration",
+        "describe"
+      ],
+      "exit": 0,
+      "files": {},
+      "name": "describe",
+      "report": {
+        "capabilities": [],
+        "claims": [],
+        "evidence_maturity": "architecture_only",
+        "repository": "PROBANTIA-AGENT-CALIBRATION",
+        "status": "described"
+      }
+    },
+    {
+      "argv": [
+        "probantia-agent-calibration",
+        "describe",
+        "now"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "describe-extra-argument",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    },
+    {
+      "argv": [
+        "probantia-agent-calibration",
+        "admit"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "unknown-group",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    },
+    {
+      "argv": [
+        "probantia-agent-calibration"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "no-group",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    }
+  ]
+}
