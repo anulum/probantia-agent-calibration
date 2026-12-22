@@ -24,7 +24,7 @@ from codemeta import CodemetaRefusal, encode, select_codemeta
 from repository_policy import admit_root
 
 REPOSITORY_NAME = "PROBANTIA-AGENT-CALIBRATION"
-#: The Tier-0 lifecycle phases a published repository may declare, in order. A repository stays at
+#: The lifecycle phases a published repository may declare, in order. A repository stays at
 #: ``public_repository`` until its release transition; only ``release_or_deployment`` admits release surfaces.
 LIFECYCLES = ("public_repository", "release_or_deployment")
 #: This repository's phase: released packages with reproducible artefacts and release gates.
@@ -33,7 +33,7 @@ LIFECYCLE = "release_or_deployment"
 PUBLIC_REMOTE = "https://github.com/anulum/probantia-agent-calibration"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "18449f5e338c615bdcd1a49f2aa11b5239c2373b823eea9e34f8db79d87edbfd"
+LOCK_SHA256 = "3a3a42def42419e6ad13b300d41b456c0b2ea8b8382b3b7d95841d5813890bca"
 MAX_INPUT_BYTES = 1_048_576
 
 
@@ -60,7 +60,7 @@ EVIDENCE_MATURITY = MATURITY_ORDER[1] if CAPABILITIES else MATURITY_ORDER[0]
 QUALIFIED_OWNED_SCHEMA_IDS = sorted(
     {str(item) for entry in CAPABILITIES for item in _as_list(entry["schema_ids_qualified"])}
 )
-#: The Tier 0 requirement set reported: implemented capability once one exists.
+#: The set of requirements reported: implemented capability once one exists.
 SCOPE = "implemented_capability" if CAPABILITIES else "local_scaffold"
 
 
