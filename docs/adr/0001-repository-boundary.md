@@ -17,6 +17,7 @@ An agent fleet that runs science must itself be measured, or its confidence beco
 ## Decision
 
 **What Probantia Agent Calibration owns:**
+
 - forecast binding;
 - cohort manifest;
 - calibration report;
@@ -41,6 +42,7 @@ An agent fleet that runs science must itself be measured, or its confidence beco
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Calibration is a scientific measurement on admitted outcomes, read by fleet assurance as data.
 - Playbooks are versioned like any other method.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

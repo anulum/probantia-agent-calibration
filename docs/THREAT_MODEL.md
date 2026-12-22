@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - forecasts and their bindings;
 - admitted outcomes;
 - fleet telemetry.
 
 They grant no authority to:
+
 - rank agents;
 - unblind withheld targets;
 - change an admitted outcome.

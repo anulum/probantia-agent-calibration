@@ -18,8 +18,8 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "17ff194cb09ecb8528c03bab8f1c25a56c7822a1385047372111a97bc055d119",
-    "tools/documentation_hooks.py": "df0b4ddefb999e7fe554b864e3d00bae866cbacf8233437c8968e4afc510dfc6",
+    "mkdocs.yml": "51bc9cc3322f9fe955662c02020b7a2ca2fee614a631e800186f1d310005dcb1",
+    "tools/documentation_hooks.py": "f3cde9ac46d14214a259370a5b3db9d597915677b5ccebf645c8dcd698cbd181",
     "CITATION.cff": "7d9fe7466ff8793454201d5f51a8cc70d4795a4cc2c404c44fc2d8188fb98d6a",
     ".zenodo.json": "c8182d9cd0978f376f9ada8ec3acc4c9e1d0c968ac01016a2e730656896e8641",
 }
@@ -31,6 +31,7 @@ ROOT_DOCUMENTS = frozenset(
         "CONTRIBUTING.md",
         "CONTRIBUTORS.md",
         "GOVERNANCE.md",
+        "MAINTAINERS.md",
         "NOTICE.md",
         "README.md",
         "RELEASING.md",
@@ -46,6 +47,7 @@ RENDERED_ROOT_DOCUMENTS = frozenset(
         "CONTRIBUTING.md",
         "CONTRIBUTORS.md",
         "GOVERNANCE.md",
+        "MAINTAINERS.md",
         "SECURITY.md",
         "SUPPORT.md",
         "VALIDATION.md",
@@ -69,6 +71,7 @@ API_MODULES = frozenset(
         "workflow_yaml",
         "check_documentation",
         "check_accessibility",
+        "check_commit_subject",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
