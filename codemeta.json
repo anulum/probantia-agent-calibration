@@ -19,7 +19,7 @@
   "name": "Probantia Agent Calibration",
   "programmingLanguage": "Python",
   "runtimePlatform": "Python >=3.13.16,<3.14",
-  "softwareHelp": "https://github.com/anulum/probantia-agent-calibration/tree/main/docs",
+  "softwareHelp": "https://anulum.github.io/probantia-agent-calibration/",
   "softwareRequirements": [],
   "url": "https://github.com/anulum/probantia-agent-calibration",
   "version": "0.0.2"
