@@ -268,7 +268,7 @@ CHANGELOG_FRAGMENT = re.compile(
 SELECTED_CONFIGURATION = {
     ".gitignore": "9c094c6d6db745b1c11818625134b0cf33ffb839aa9716aa2a63916302ae8a8a",
     ".gitattributes": "975104f8928178e97a3a5ae10100cb64ab4e7e7b4bb9c273e3f0a80089ae530c",
-    ".github/dependabot.yml": "996cecaf6e14cdbd559fe15c6252fd63b1e86b9e0a1bd0762207aaee1e4f3813",
+    ".github/dependabot.yml": "39c08a74ed60cd8ec45831e39086a3e2179e0d12b5da3eda594875b60ae01473",
 }
 DIRECTORIES = frozenset({"LICENSES", "tests"})
 EXCLUDED = frozenset(
