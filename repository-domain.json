@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-AGENT-CALIBRATION",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "c916e9e21e81a9061bd9eba57256ba2960fd92fde8af0e67252edf0ebc7f7df7",
+    "development_lock_sha256": "eb6c7efb5792ab4fbf08cf25cd061426b047e29e307134ccc608bebb73338346",
     "supported_range": ">=3.13.16,<3.14"
   }
 }
