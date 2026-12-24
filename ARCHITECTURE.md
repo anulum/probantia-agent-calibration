@@ -14,6 +14,7 @@ PROBANTIA-AGENT-CALIBRATION — repository foundation
 
 The checkout contains:
 
+- the package `probantia-agent-calibration`, whose command prints the declared design;
 - repository validation tooling;
 - dedicated tests;
 - workflow definitions;

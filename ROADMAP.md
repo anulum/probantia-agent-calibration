@@ -37,6 +37,6 @@ PROBANTIA-AGENT-CALIBRATION — repository foundation
 **Requires its own evidence and explicit approval:**
 
 - freezing a calibration benchmark;
-- public activation and release.
+- publication of the package and each further release.
 
 No availability date is promised. No performance or productivity gain is promised either.

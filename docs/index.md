@@ -10,7 +10,7 @@ PROBANTIA-AGENT-CALIBRATION — repository foundation
 
 # Probantia Agent Calibration
 
-Probantia Agent Calibration is being built to measure the agent fleet as a scientific instrument: whether stated probabilities match admitted outcomes, and how independent reviewers are in practice. Its current executable surface is repository validation tooling. It has no calibrate, measure or rank command, no registered record format and no measured calibration round.
+Probantia Agent Calibration is being built to measure the agent fleet as a scientific instrument: whether stated probabilities match admitted outcomes, and how independent reviewers are in practice. Its current executable surface is the package `probantia-agent-calibration`, whose command prints the declared design, and repository validation tooling. It has no calibrate, measure or rank command, no registered record format and no measured calibration round.
 
 Agents are never ranked on hidden labels, and related runs are counted as related.
 
