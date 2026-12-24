@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_repository_metadata import LIFECYCLE, SCOPE
 
-PROVENANCE_SHA256 = "3b91332dce5e39457222884b99c4caca9cafc8bd5baaec72a98c1b9fcb85248a"
+PROVENANCE_SHA256 = "1c38b0c7584ad39c882f2fef36747bc63dedbb5205483029f236f50e23114305"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -27,6 +27,8 @@ ROLES = {
     "semgrep.yml": "rules",
     "dependency-review.yml": "review",
     "pages.yml": "site-publication",
+    "compatibility.yml": "scheduled",
+    "benchmarks.yml": "scheduled",
     # Package publication exists only after the release transition; before it, publish.yml refuses.
     **({"publish.yml": "package-publication"} if LIFECYCLE == "release_or_deployment" else {}),
 }

@@ -18,7 +18,7 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "dd845fb86503a61c05adb5df271c46cb0e463d4a722599b14702651de3c6d43c",
+    "mkdocs.yml": "3e6f97bd37dc4c1e07023d605c1a77d7c2625366fe34ff42c7b607dc1e66fe1e",
     "tools/documentation_hooks.py": "e7103ca6ebe107c1714546a4ca927276e4befcd00da899403cf3301c1d1dd6d3",
     "CITATION.cff": "7d9fe7466ff8793454201d5f51a8cc70d4795a4cc2c404c44fc2d8188fb98d6a",
     ".zenodo.json": "c8182d9cd0978f376f9ada8ec3acc4c9e1d0c968ac01016a2e730656896e8641",
@@ -70,6 +70,8 @@ API_MODULES = frozenset(
         "check_workflow_policy",
         "workflow_rules",
         "site_workflow_rules",
+        "scheduled_workflow_rules",
+        "measure",
         "workflow_yaml",
         "check_documentation",
         "check_accessibility",
@@ -93,6 +95,8 @@ API_MODULES = frozenset(
         "probantia_agent_calibration.command",
     }
 )
+#: Documented modules that live in ``benchmarks``; every other bare name is a tool.
+BENCHMARK_MODULES = frozenset({"measure"})
 #: The path of the published site on its host; the renderer starts root-relative links with it.
 SITE_PATH = "/probantia-agent-calibration/"
 PRIVATE_PARTS = frozenset({"internal", ".coordination", "agentic-shared", "agentic_project_memory"})
