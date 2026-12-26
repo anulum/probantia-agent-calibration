@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_repository_metadata import LIFECYCLE, SCOPE
 
-PROVENANCE_SHA256 = "924721a74c166d33e601f02b7a6f37fcef85b8d08bac82bdec91cf529d3a307f"
+PROVENANCE_SHA256 = "3f8ff735a35bc3e811d3f372d5989e23c536c2073cbb798a73a4036648037e3a"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
