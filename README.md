@@ -59,7 +59,7 @@ There is no calibrate, measure or rank command, no registered record format, and
 | Playbook | A versioned scientific-method procedure for one step of the cycle |
 | Independence measurement | How often reviewers from different vendors agree and disagree, measured on admitted outcomes |
 
-**Static imports:** only Probantia Admission and Congruentia Benchmark. A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
+**Static imports allowed by the design, none of them made yet:** only Probantia Admission and Congruentia Benchmark. A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
 
 **Records read without importing their code:**
 
@@ -68,7 +68,7 @@ There is no calibrate, measure or rank command, no registered record format, and
 | Probantia Registry | admitted outcomes by digest |
 | Fleet telemetry | read-only operational data, owned outside this group |
 
-**Downstream:** fleet assurance reads its results by digest.
+**Planned downstream:** fleet assurance reads its results by digest.
 
 **Explicit non-claims and operating boundaries:**
 
@@ -103,7 +103,7 @@ The [documentation](https://anulum.github.io/probantia-agent-calibration/) has a
 
 **Not claimed:**
 
-- a hosted service or released package;
+- a hosted service or a package on PyPI;
 - a calibration result, an agent ranking or an independence figure.
 
 ## Licence
