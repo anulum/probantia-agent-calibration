@@ -5847,8 +5847,8 @@
       ".github/workflows/scorecard.yml": "6864d2111e19dcdb7eda69b7d4d2960413aacbbc485e17ef586c487edfe5888e",
       ".github/workflows/security-audit.yml": "3b1214ffcaafedc0392a6811219b1e6bb249a70a43aefe34cfd17860988203ae",
       ".pre-commit-config.yaml": "3743485a879b6a2448852c87686cb11826292b9f6cfa30c024dabd6ed839fc67",
-      "Makefile": "9f17b018f2fc2f6c851f72fd3dc3526cbfc4d51df9c7c46aff93f2116c7d75af",
-      "native-tool-provenance.json": "cf0e933cc1c0b3cdecef2a7349ff853747ab4e7f49b3fd42c77451652b4892a3",
+      "Makefile": "14bcb28a7ad16acdd3c25b8c31faf5157793829d3fb8a0c18d5cfe1eeca3c1b8",
+      "native-tool-provenance.json": "2883b13ec04c56aaec0171fedc2496cccf0de1b0f09f296a8ca7a905d38afa8c",
       "pyproject.toml": "8258c08e031951949331fb7bc37b324bbe66baf6f09b13c0b67d3cfd2e04843f",
       "requirements-dev.in": "70772112c7d60f378021ba5fb1fe9bce48b31060d497d647e33a0891abf50fe2",
       "requirements-dev.txt": "58be010943317c6fb58fdc82e4fbe91aaf6364cf53c1477a6f4639b01bd2a58f",
@@ -5858,7 +5858,7 @@
       "requirements-fuzz.txt": "cbb511f896daf3af102b63cbb39d044d84e4981c74e734f8fc1961550a850f11",
       "requirements-rejection.in": "fcbc3982072482bfaa8e8f2a137f17d33c492c2d2e0805e467bb762c2a572f89",
       "requirements-rejection.txt": "1678d066a9c53fd3ba185c4eee5430a2eb8af217cad60c66add451acabcd638e",
-      "workflow-provenance.json": "7b7075449467fb24cddcf21815899bc50a4305fe5cd9a2a3d44a0d1bf96f86c6"
+      "workflow-provenance.json": "e348f92d5f202ffcb5ab6020b40728f0657ffe9616daa408fcd80b500901fb3e"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
