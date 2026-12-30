@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_repository_metadata import LIFECYCLE, SCOPE
 
-PROVENANCE_SHA256 = "3731d8504e9e0b882c7de761bd628563eb864a5b10181d1bde3e791121087d6d"
+PROVENANCE_SHA256 = "342bd5d30c8f0fa4c9cbe84432cf25433c4a11cb1e303072a41d4df9ffd0cf84"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -25,6 +25,7 @@ ROLES = {
     "scorecard.yml": "publication",
     "link-check.yml": "link-check",
     "semgrep.yml": "rules",
+    "proofs.yml": "proofs",
     "dependency-review.yml": "review",
     "pages.yml": "site-publication",
     "compatibility.yml": "scheduled",
@@ -80,6 +81,8 @@ EGRESS_ENDPOINTS: dict[str, tuple[str, ...]] = {
         "storage.googleapis.com:443",
     ),
     "site-publication": ("github.com:443",),
+    # One download from a release; a recorded run of another job shows the same two hosts for one.
+    "proofs": ("github.com:443", "release-assets.githubusercontent.com:443"),
     "none": (),
 }
 #: The endpoint class of the single job of each read-only workflow outside the correctness workflow.
@@ -89,6 +92,7 @@ EGRESS_CLASS = {
     "sbom.yml": "tooling",
     "security-audit.yml": "tooling-osv",
     "codeql.yml": "tooling-github-api",
+    "proofs.yml": "proofs",
 }
 #: The weekly external-link check reaches whichever hosts the tracked documentation links to, so no allow-list can
 #: hold for it. The Semgrep job pulls its images from a delivery host that the registry chooses for each pull, and one
@@ -193,6 +197,7 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         ("run", "make semgrep"),
         ("run", "make container-recipe"),
     ],
+    "proofs.yml": [*BASE_OPERATIONS[:2], ("run", "make proofs")],
     "dependency-review.yml": [*BASE_OPERATIONS[:2], ("uses", DEPENDENCY_REVIEW)],
     "pre-commit.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make hook-check")],
     "sbom.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make sbom")],
@@ -973,6 +978,7 @@ def check_job_policy(name: str, job: object) -> list[WorkflowIssue]:
         "docs.yml": {"make docs", "make accessibility"},
         "link-check.yml": {"make hosted-link-check"},
         "semgrep.yml": {"make semgrep", "make container-recipe"},
+        "proofs.yml": {"make proofs"},
         "dependency-review.yml": set(),
         "security-audit.yml": {"make source-audit", "make native-tools"},
         "sbom.yml": {"make sbom", "make native-tools"},
