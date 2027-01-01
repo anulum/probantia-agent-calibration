@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # PROBANTIA-AGENT-CALIBRATION — development dependency alignment
@@ -23,7 +23,7 @@ from typing import TextIO, TypedDict, cast
 from bootstrap_native_tools import bootstrap_native_tools
 from process_exit import run_main
 
-PROVENANCE_SHA256 = "e68921a055774f54b9bd6e84141331568cc2d47d1fb517ed3a188c0ce1e3a330"
+PROVENANCE_SHA256 = "efa3aa1a1580ce76c8640593c8afc6059124d484d70fb78b21c7018bbe54098b"
 MAX_INPUT_BYTES = 2_097_152
 
 
